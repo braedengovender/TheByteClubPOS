@@ -61,7 +61,7 @@ The application includes secure role-based authentication, real-time inventory m
 - Dashboard analytics
 - Sales statistics
 
-## Authentication
+## Application Walkthrough
 ### Loading Screen
 <img width="1356" height="718" alt="0" src="https://github.com/user-attachments/assets/b119e2ee-25d5-4550-9c1f-0c134b080cda" />
 The application launches with a branded loading screen before connecting to the database.
@@ -157,7 +157,7 @@ Common issues and solutions are available directly inside the application.
 - GitHub
 
 ## Project Status
-This project was completed as part of a third-year software development group assignment at the University of KwaZulu-Natal and is no longer under active development. It is being shared to showcase the work completed during the project.
+This project was completed as part of a third-year software development group assignment for ISTN3AS: Applied Systems Implementation 1 at the University of KwaZulu-Natal and is no longer under active development. It is being shared to showcase the work completed during the project.
 
 ## Installation:
 > **Note:** This project was developed using a SQL Server database hosted on the University of KwaZulu-Natal network. Running the application requires access to the university's SQL Server database through the GlobalProtect VPN. As a result, the project cannot be run outside the UKZN environment without modifying the database configuration.
@@ -171,7 +171,7 @@ This project was completed as part of a third-year software development group as
 
 ## Future Improvements
 Although the system meets the core project requirements, there are several features we would like to implement in future versions:
-- Develop a web-based version of the application.
+- A web-based storefront was built as a follow-up project: [SamsLiquorShop](https://github.com/braedengovender/SamsLiquorShop)
 - Complete the refund processing functionality with automatic stock adjustments.
 - Add supplier management functionality.
 - Allow managers to create, track and receive purchase orders from suppliers.
